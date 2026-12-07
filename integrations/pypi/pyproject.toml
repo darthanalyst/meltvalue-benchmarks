@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meltvalue"
+version = "1.0.0"
+description = "Zero-dependency Python client and CLI for live gold, silver, platinum, palladium spot prices and U.S. coin melt values via MeltValue.com (no API key required)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+keywords = ["gold", "silver", "platinum", "palladium", "spot-price", "melt-value", "bullion", "coins", "commodities"]
+authors = [{name = "MeltValue.com"}]
+
+[project.urls]
+Homepage = "https://meltvalue.com/data"
+Documentation = "https://meltvalue.com/api/v1/openapi.json"
+Repository = "https://github.com/darthanalyst/meltvalue-benchmarks"
+
+[project.scripts]
+meltvalue = "meltvalue.cli:main"

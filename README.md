@@ -1,6 +1,8 @@
 # MeltValue Precious Metals Benchmarks
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24944963.svg)](https://doi.org/10.5281/zenodo.24944963)
+[![Live Gold Price](https://meltvalue.com/badge/gold-usd.svg)](https://meltvalue.com/gold-spot-price)
+[![Live Silver Price](https://meltvalue.com/badge/silver-usd.svg)](https://meltvalue.com/silver-spot-price)
 
 Summary benchmark tables and formal citation metadata for original empirical research and primary-sourced statistics published by [MeltValue.com](https://meltvalue.com/data).
 
@@ -25,7 +27,7 @@ Summary benchmark tables and formal citation metadata for original empirical res
 - **Gold Record High by Currency (118 currencies):** https://meltvalue.com/gold-record-high-by-currency
 - **All Research, Live JSON APIs & MCP Server:** https://meltvalue.com/data
 
-## Free Live APIs & Machine-Readable Access
+## Free Live APIs, SDKs & Spreadsheet Integrations
 
 - **Live Spot Prices JSON API:** `https://meltvalue.com/api/v1/spot` (`?currency=EUR&unit=gram`)
 - **Live Coin Melt Values JSON API:** `https://meltvalue.com/api/v1/coins` (`?metal=silver&q=morgan`)
@@ -33,6 +35,11 @@ Summary benchmark tables and formal citation metadata for original empirical res
 - **OpenAPI 3.1 Spec:** `https://meltvalue.com/api/v1/openapi.json`
 - **Clean Markdown Copies:** Append `.md` to any MeltValue URL or send `Accept: text/markdown`
 - **LLM Directory:** `https://meltvalue.com/llms.txt`
+- **Node.js / npm SDK & CLI:** [`integrations/npm`](integrations/npm) (zero-dependency `getSpotPrices`, `getCoinMeltValues`, `calculateScrapMelt`)
+- **Python / PyPI SDK & CLI:** [`integrations/pypi`](integrations/pypi) (zero-dependency stdlib client + CLI)
+- **Google Sheets Custom Formulas + Stack Tracker:** [`integrations/google-sheets`](integrations/google-sheets) (`=MELTVALUE()`, `=COINMELT()`, `=GOLDKARAT()`)
+- **TradingView Pine Script v5 Indicator:** [`integrations/tradingview/gold-silver-ratio-bands.pine`](integrations/tradingview/gold-silver-ratio-bands.pine)
+- **Free Embeddable Website Widgets & Live SVG Badges:** https://meltvalue.com/widget & https://meltvalue.com/widget/badges
 
 ## Ready-to-Paste Citations (With Required Backlink)
 

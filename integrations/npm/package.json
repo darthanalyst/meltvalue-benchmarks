@@ -1,0 +1,37 @@
+{
+  "name": "meltvalue",
+  "version": "1.0.0",
+  "description": "Zero-dependency client and CLI for live gold, silver, platinum, palladium spot prices and U.S. coin melt values via MeltValue.com (no API key required).",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "bin": {
+    "meltvalue": "./bin/meltvalue.mjs"
+  },
+  "keywords": [
+    "gold",
+    "silver",
+    "platinum",
+    "palladium",
+    "spot-price",
+    "melt-value",
+    "precious-metals",
+    "bullion",
+    "coins",
+    "numismatics",
+    "commodities",
+    "finance"
+  ],
+  "homepage": "https://meltvalue.com/data",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/darthanalyst/meltvalue-benchmarks.git",
+    "directory": "integrations/npm"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
