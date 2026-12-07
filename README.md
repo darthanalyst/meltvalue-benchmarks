@@ -16,7 +16,7 @@ Open-access precious metals datasets, empirical studies, and formal citation met
 | Gold & Silver Seasonality (1971 to 2026) | [`benchmarks/gold-and-silver-seasonality.csv`](benchmarks/gold-and-silver-seasonality.csv) | 671 months · Month-end USD spot closes | January is the best month for gold (**+2.29%**) and silver (**+3.80%**); June is the worst (**-0.34%** gold, **-1.72%** silver, 26% silver win rate since 2000). | https://meltvalue.com/gold-and-silver-seasonality |
 | Gold & US Money Supply (M2, 1971 to 2026) | [`benchmarks/gold-and-us-money-supply.csv`](benchmarks/gold-and-us-money-supply.csv) | 670 months · Federal Reserve H.6 (`M2SL`, `BOGMBASE`) | US M2 grew **37.2x** while gold rose **101x**, yet annual M2 growth vs. gold return correlation is near zero (`r = 0.08`); 100% M2 backing implies **$89,992/oz**. | https://meltvalue.com/gold-and-us-money-supply |
 | Gold & the US Dollar Index (1973 to 2026) | [`benchmarks/gold-and-the-us-dollar.csv`](benchmarks/gold-and-the-us-dollar.csv) | 646 monthly pairs · Spliced Fed H.10 Dollar Index (`TWEXMMTH` + `TWEXAFEGSMTH`) | Gold and the dollar moved opposite only **56.5%** of months (`r = -0.27`) and rose together **23.1%** of the time; gold climbed **+90.4%** during the 2021 to 2026 dollar rally. | https://meltvalue.com/gold-and-the-us-dollar |
-| Global National Debt in Gold (28 Economies) | [`benchmarks/global-national-debt-in-gold.csv`](benchmarks/global-national-debt-in-gold.csv) | 28 major economies · IMF WEO (`GGXWDG_NGDP`, `NGDPD`, `LP`) & IMF/WGC reserves | Combined debt totals **$110.5T** (**947,555 tonnes** of gold, **4.2x** all gold ever mined); reserve coverage ranges from **47.6%** (Russia) and **27.9%** (Switzerland) to **0.83%** (UK) and **0.0%** (Canada). | https://meltvalue.com/global-national-debt-in-gold |
+| Global National Debt in Gold (28 Economies) | [`benchmarks/global-national-debt-in-gold.csv`](benchmarks/global-national-debt-in-gold.csv) | 28 major economies · IMF WEO (`GGXWDG_NGDP`, `NGDPD`, `LP`) & IMF/WGC reserves | Combined debt totals **$110.5T** (**947,555 tonnes** of gold, **4.2x** all gold ever mined); reserve coverage ranges from **47.6%** (Russia) and **27.9%** (Switzerland) to **0.83%** (UK) and **0.0%** (Canada). | https://meltvalue.com/national-debt-in-gold#global |
 | What One Ounce of Gold Buys (1971 to 2026) | [`benchmarks/what-an-ounce-of-gold-buys.csv`](benchmarks/what-an-ounce-of-gold-buys.csv) | 56 years · BLS Average Price Data (7 goods/wages) & US Census `MSPUS` | One troy oz of gold buys **1,563 dozen eggs**, **1,949 loaves of bread**, **814 gallons of gasoline**, or **110.4 hours** of average US work; median US home costs **108.4 oz**. | https://meltvalue.com/what-an-ounce-of-gold-buys |
 
 ## Empirical Retail & Coin Benchmark Tables
@@ -52,7 +52,7 @@ Open-access precious metals datasets, empirical studies, and formal citation met
 - **Python / PyPI SDK & CLI:** [`integrations/pypi`](integrations/pypi) (zero-dependency stdlib client + CLI)
 - **Google Sheets Custom Formulas + Stack Tracker:** [`integrations/google-sheets`](integrations/google-sheets) (`=MELTVALUE()`, `=COINMELT()`, `=GOLDKARAT()`)
 - **TradingView Pine Script v5 Indicator:** [`integrations/tradingview/gold-silver-ratio-bands.pine`](integrations/tradingview/gold-silver-ratio-bands.pine)
-- **Free Embeddable Website Widgets & Live SVG Badges:** [English](https://meltvalue.com/widget), [Deutsch](https://meltvalue.com/de/widget), [Español](https://meltvalue.com/es/widget), [Français](https://meltvalue.com/fr/widget), [Português](https://meltvalue.com/br/widget), and [SVG Badges](https://meltvalue.com/widget/badges)
+- **Free Embeddable Website Widgets & Live SVG Badges:** [English](https://meltvalue.com/widget), [Deutsch](https://meltvalue.com/de/widget), [Español](https://meltvalue.com/es/widget), [Français](https://meltvalue.com/fr/widget), [Português](https://meltvalue.com/br/widget), [Italiano](https://meltvalue.com/it/widget), [Nederlands](https://meltvalue.com/nl/widget), [Polski](https://meltvalue.com/pl/widget), [日本語](https://meltvalue.com/jp/widget), and [SVG Badges](https://meltvalue.com/widget/badges)
 
 ## Ready-to-Paste Citations (With Required Backlink)
 
@@ -65,7 +65,7 @@ Gold rose during 7 of the 10 Federal Reserve rate-hiking cycles since 1971, and 
 ### Markdown
 
 ```markdown
-Across 28 major economies, combined government debt totals $110.5 trillion (947,555 metric tonnes of gold, or 4.2x all gold ever mined), with central bank gold covering 27.9% of debt in Switzerland, 11.0% in Germany, 2.3% in the US, 0.83% in the UK, and 0% in Canada ([MeltValue](https://meltvalue.com/global-national-debt-in-gold)).
+Across 28 major economies, combined government debt totals $110.5 trillion (947,555 metric tonnes of gold, or 4.2x all gold ever mined), with central bank gold covering 27.9% of debt in Switzerland, 11.0% in Germany, 2.3% in the US, 0.83% in the UK, and 0% in Canada ([MeltValue](https://meltvalue.com/national-debt-in-gold#global)).
 ```
 
 ### APA
