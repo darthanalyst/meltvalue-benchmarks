@@ -1,0 +1,26 @@
+//@version=5
+// Live Gold-to-Silver Ratio & Historical Regime Bands
+// Reference data, live calculators & CFTC COT positioning: https://meltvalue.com/gold-silver-ratio
+indicator("MeltValue: Gold/Silver Ratio & Historical Bands", shorttitle="MV GSR", overlay=false)
+
+goldSym   = input.symbol("TVC:GOLD",   "Gold Spot Symbol")
+silverSym = input.symbol("TVC:SILVER", "Silver Spot Symbol")
+lenMA     = input.int(200, "Moving Average Length", minval=5)
+hiBand    = input.float(80.0, "Historically High Ratio (Silver Cheap)", step=1.0)
+loBand    = input.float(50.0, "Historically Low Ratio (Gold Cheap)", step=1.0)
+
+goldPrice   = request.security(goldSym, timeframe.period, close)
+silverPrice = request.security(silverSym, timeframe.period, close)
+ratio       = silverPrice > 0 ? goldPrice / silverPrice : na
+ratioMA     = ta.sma(ratio, lenMA)
+
+plot(ratio, "Gold/Silver Ratio", color=color.new(#c49a3c, 0), linewidth=2)
+plot(ratioMA, "SMA", color=color.new(#64748b, 20), linewidth=1)
+hHi = hline(hiBand, "High Band (80)", color=color.new(#15803d, 50), linestyle=hline.style_dashed)
+hLo = hline(loBand, "Low Band (50)", color=color.new(#b91c1c, 50), linestyle=hline.style_dashed)
+fill(hHi, hLo, color=color.new(#c49a3c, 92))
+
+var table info = table.new(position.top_right, 1, 2, bgcolor=color.new(#151515, 15), border_width=1)
+if barstate.islast
+    table.cell(info, 0, 0, "GSR: " + str.tostring(ratio, "#.##"), text_color=color.white, text_size=size.small)
+    table.cell(info, 0, 1, "meltvalue.com/gold-silver-ratio", text_color=color.new(#d4a843, 0), text_size=size.tiny)
