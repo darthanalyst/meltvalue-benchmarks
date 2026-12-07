@@ -5,18 +5,25 @@ title: "MeltValue Precious Metals Benchmarks"
 authors:
   - name: "MeltValue.com"
     website: "https://meltvalue.com/"
-version: "2026.12"
+version: "2026.12.1"
 doi: "10.5281/zenodo.24944963"
 date-released: "2026-12-07"
 license: "CC-BY-4.0"
 url: "https://meltvalue.com/data"
 repository-code: "https://github.com/darthanalyst/meltvalue-benchmarks"
-abstract: "Summary benchmark tables from MeltValue.com original precious metals studies (solid gold and sterling silver jewelry markups vs. melt value, 16-year LBMA analyst forecast accuracy, 14K gold chain weights, and U.S. coin fine metal content). Licensed under CC BY 4.0 with required backlink attribution to MeltValue.com."
+abstract: "Open-access precious metals datasets and empirical studies from MeltValue.com: 56-year gold vs. Federal Reserve interest rates and TIPS real yields, gold & silver monthly seasonality, gold vs. US M2 money supply, gold vs. the US Dollar Index, global national debt in gold across 28 major economies, everyday US purchasing power of an ounce of gold (1971 to 2026), solid gold and sterling silver jewelry markups vs. melt value, 16-year LBMA forecast accuracy, 14K gold chain weights, and U.S. coin fine metal content. Licensed under CC BY 4.0 with required backlink attribution to MeltValue.com."
 keywords:
   - gold
   - silver
   - melt value
   - precious metals
+  - interest rates
+  - TIPS real yields
+  - M2 money supply
+  - US dollar index
+  - gold seasonality
+  - national debt in gold
+  - purchasing power
   - jewelry markup
   - bullion coins
   - LBMA forecast accuracy
