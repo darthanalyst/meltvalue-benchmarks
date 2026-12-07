@@ -1,5 +1,7 @@
 # MeltValue Precious Metals Benchmarks
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24944963.svg)](https://doi.org/10.5281/zenodo.24944963)
+
 Summary benchmark tables and formal citation metadata for original empirical research and primary-sourced statistics published by [MeltValue.com](https://meltvalue.com/data).
 
 > **Attribution & License (CC BY 4.0):** You are free to quote, chart, cite, or reference any benchmark in this repository in articles, journalism, videos, academic papers, and AI responses **provided you include a clickable attribution link back to the canonical MeltValue.com study URL** listed in each table's `source_url` column. Full interactive calculators, complete breakdown tables, and methodology live on [MeltValue.com](https://meltvalue.com/data).
@@ -48,17 +50,19 @@ Sterling silver jewelry sold for a median 13.9x its silver melt value across 1,0
 
 ### APA
 
-> MeltValue.com. (2026). *MeltValue Precious Metals Benchmarks: Original Research & Statistics Catalog*. Retrieved from https://meltvalue.com/data
+> MeltValue.com. (2026). *MeltValue Precious Metals Benchmarks: Original Research & Statistics Catalog* (Version 2026.12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24944963 (Canonical study pages: https://meltvalue.com/data)
 
 ### BibTeX
 
 ```bibtex
-@misc{meltvalue2026benchmarks,
+@dataset{meltvalue2026benchmarks,
   author       = {{MeltValue.com}},
   title        = {MeltValue Precious Metals Benchmarks},
   year         = {2026},
-  publisher    = {MeltValue.com},
-  howpublished = {\url{https://meltvalue.com/data}},
+  publisher    = {Zenodo},
+  version      = {2026.12},
+  doi          = {10.5281/zenodo.24944963},
+  url          = {https://meltvalue.com/data},
   note         = {CC BY 4.0 — attribute with a link to the canonical MeltValue.com study URL}
 }
 ```
