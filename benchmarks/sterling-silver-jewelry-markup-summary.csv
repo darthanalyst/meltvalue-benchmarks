@@ -1,0 +1,6 @@
+metric,seller_or_scope,value,sample_size,recorded_date,source_url
+median_price_vs_melt,All sellers,13.9x,1015,2026-11-28,https://meltvalue.com/sterling-silver-jewelry-markup
+median_price_vs_melt,Harlembling,13.3x,1015,2026-11-28,https://meltvalue.com/sterling-silver-jewelry-markup
+median_price_vs_melt,Ross-Simons,14.1x,1015,2026-11-28,https://meltvalue.com/sterling-silver-jewelry-markup
+silver_share_of_retail_price,All sellers median,7%,1015,2026-11-28,https://meltvalue.com/sterling-silver-jewelry-markup
+resale_return_specialist_buyer,Typical piece,5%,1015,2026-11-28,https://meltvalue.com/sterling-silver-jewelry-markup

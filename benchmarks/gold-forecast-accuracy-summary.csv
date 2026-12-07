@@ -1,0 +1,8 @@
+metal,metric,value,period,source_url
+gold,lbma_consensus_mean_abs_error,8.1%,2010-2025,https://meltvalue.com/gold-forecast-accuracy
+gold,january_no_change_benchmark_mae,8.6%,2010-2025,https://meltvalue.com/gold-forecast-accuracy
+gold,years_analysts_beat_no_change,11 of 16,2010-2025,https://meltvalue.com/gold-forecast-accuracy
+gold,largest_overestimate_miss_year,2013 (24%),2010-2025,https://meltvalue.com/gold-forecast-accuracy
+silver,lbma_consensus_mean_abs_error,11.1%,2010-2025,https://meltvalue.com/gold-forecast-accuracy
+silver,january_no_change_benchmark_mae,10.6%,2010-2025,https://meltvalue.com/gold-forecast-accuracy
+platinum,years_forecast_too_high,12 of 16,2010-2025,https://meltvalue.com/gold-forecast-accuracy

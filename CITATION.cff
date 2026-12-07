@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you cite these benchmarks, please link directly to the canonical MeltValue.com study URL listed in the dataset (CC BY 4.0)."
+type: dataset
+title: "MeltValue Precious Metals Benchmarks"
+authors:
+  - name: "MeltValue.com"
+    website: "https://meltvalue.com/"
+version: "2026.12"
+date-released: "2026-12-07"
+license: "CC-BY-4.0"
+url: "https://meltvalue.com/data"
+repository-code: "https://github.com/darthanalyst/meltvalue-benchmarks"
+abstract: "Summary benchmark tables from MeltValue.com original precious metals studies (solid gold and sterling silver jewelry markups vs. melt value, 16-year LBMA analyst forecast accuracy, 14K gold chain weights, and U.S. coin fine metal content). Licensed under CC BY 4.0 with required backlink attribution to MeltValue.com."
+keywords:
+  - gold
+  - silver
+  - melt value
+  - precious metals
+  - jewelry markup
+  - bullion coins
+  - LBMA forecast accuracy
+  - pawn shop statistics

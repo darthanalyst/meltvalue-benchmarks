@@ -1,0 +1,7 @@
+metric,seller_or_scope,value,sample_size,recorded_date,source_url
+median_price_vs_melt,Jacoje,2.01x,1885,2026-11-28,https://meltvalue.com/gold-jewelry-markup
+median_price_vs_melt,Costco,2.24x,1885,2026-11-28,https://meltvalue.com/gold-jewelry-markup
+median_price_vs_melt,Goldmania,2.77x,1885,2026-11-28,https://meltvalue.com/gold-jewelry-markup
+median_price_vs_melt,Ross-Simons,4.38x,1885,2026-11-28,https://meltvalue.com/gold-jewelry-markup
+listings_showing_gold_weight,Kay/Zales/Jared/Macys/Blue Nile,0 of 38,38,2026-11-28,https://meltvalue.com/gold-jewelry-markup
+resale_return_specialist_buyer,Typical Costco piece,33%,144,2026-11-28,https://meltvalue.com/gold-jewelry-markup
