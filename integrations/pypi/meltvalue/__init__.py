@@ -57,18 +57,25 @@ def calculate_scrap_melt(
     metal: str = "gold",
     weight: float = 10.0,
     unit: str = "gram",
-    purity: float = 14.0,
+    purity: float | None = None,
     currency: str = "USD",
 ) -> dict[str, Any]:
     """Compute live scrap melt value for a weight and purity/karat."""
     if weight < 0:
         raise ValueError("weight must be non-negative")
+    metal_key = metal.lower()
+    if purity is None:
+        purity = 14.0 if metal_key == "gold" else 1.0
+    fineness = purity / 24.0 if (metal_key == "gold" and 1.0 < purity <= 24.0) else purity
+    if not (0.0 < fineness <= 1.0):
+        raise ValueError(
+            "purity must be a decimal fineness in (0, 1] (or karat in (1, 24] for gold)"
+        )
     spot = get_spot_prices(currency=currency, unit="troy_ounce")
-    m = spot.get("metals", {}).get(metal.lower())
+    m = spot.get("metals", {}).get(metal_key)
     if not m:
         raise ValueError(f"Unknown metal: {metal}")
 
-    fineness = purity / 24.0 if (metal.lower() == "gold" and 1.0 < purity <= 24.0) else purity
     oz = weight / GRAMS_PER_TROY_OZ if unit == "gram" else weight / 20.0 if unit == "dwt" else weight
     return {
         "metal": metal.lower(),

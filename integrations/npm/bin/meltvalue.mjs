@@ -23,11 +23,14 @@ try {
     });
     console.log(JSON.stringify(data, null, 2));
   } else if (cmd === 'melt') {
+    const metal = flag('metal', 'gold').toLowerCase();
+    const rawPurity = flag('purity', undefined);
+    const purity = rawPurity !== undefined ? parseFloat(rawPurity) : (metal === 'gold' ? 14 : 1);
     const data = await calculateScrapMelt({
-      metal: flag('metal', 'gold'),
+      metal,
       weight: parseFloat(flag('weight', '10')),
       unit: flag('unit', 'gram'),
-      purity: parseFloat(flag('purity', '14')),
+      purity,
       currency: flag('currency', 'USD'),
     });
     console.log(JSON.stringify(data, null, 2));

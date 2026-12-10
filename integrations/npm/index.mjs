@@ -55,18 +55,22 @@ export async function getCoinMeltValues({ metal, q, currency = 'USD' } = {}) {
  * @param {'gold'|'silver'|'platinum'|'palladium'} options.metal
  * @param {number} options.weight
  * @param {'gram'|'dwt'|'troy_ounce'} [options.unit='gram']
- * @param {number} [options.purity=1] Decimal fineness (0 < purity <= 1) or karat if >= 1 and metal === 'gold'
+ * @param {number} [options.purity=1] Decimal fineness (0 < purity <= 1) or karat if > 1 and <= 24 for gold
  * @param {string} [options.currency='USD']
  */
 export async function calculateScrapMelt({ metal = 'gold', weight, unit = 'gram', purity = 1, currency = 'USD' }) {
   if (typeof weight !== 'number' || !Number.isFinite(weight) || weight < 0) {
     throw new Error('weight must be a non-negative number');
   }
+  const metalKey = String(metal).toLowerCase();
+  const fineness = metalKey === 'gold' && purity > 1 && purity <= 24 ? purity / 24 : purity;
+  if (typeof fineness !== 'number' || !Number.isFinite(fineness) || fineness <= 0 || fineness > 1) {
+    throw new Error('purity must be a decimal fineness in (0, 1] (or karat in (1, 24] for gold)');
+  }
   const spot = await getSpotPrices({ currency, unit: 'troy_ounce' });
-  const m = spot.metals?.[metal];
+  const m = spot.metals?.[metalKey];
   if (!m) throw new Error(`Unknown metal: ${metal}`);
 
-  const fineness = metal === 'gold' && purity > 1 && purity <= 24 ? purity / 24 : purity;
   const oz = unit === 'gram' ? weight / GRAMS_PER_TROY_OZ : unit === 'dwt' ? weight / 20 : weight;
   const meltValue = Math.round(oz * fineness * m.price * 100) / 100;
 

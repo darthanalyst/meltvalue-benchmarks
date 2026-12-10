@@ -24,7 +24,7 @@ def main() -> None:
     p_melt.add_argument("--metal", default="gold", choices=["gold", "silver", "platinum", "palladium"])
     p_melt.add_argument("--weight", type=float, required=True)
     p_melt.add_argument("--unit", default="gram", choices=["gram", "dwt", "troy_ounce"])
-    p_melt.add_argument("--purity", type=float, default=14.0, help="Karat (e.g. 14) or decimal fineness (e.g. 0.925)")
+    p_melt.add_argument("--purity", type=float, default=None, help="Karat for gold (default 14) or decimal fineness in (0, 1] (default 1.0 for other metals)")
     p_melt.add_argument("--currency", default="USD")
 
     args = parser.parse_args()
